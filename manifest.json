@@ -1,0 +1,22 @@
+{
+  "name": "Bloco de Notas",
+  "short_name": "Notas",
+  "description": "Um bloco de notas simples e offline feito como PWA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F3D58D",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
